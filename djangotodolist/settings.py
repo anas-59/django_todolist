@@ -120,3 +120,13 @@ STATIC_URL = 'static/'
 # https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+
+# --- AWS S3 STATICFILES STORAGE ---
+# SECURITY WARNING: DO NOT COMMIT THIS TO GIT. MOVE TO ENV VARS.
+AWS_ACCESS_KEY_ID = 'AKIAJ7EXAMPLE4IT43D2Q'
+AWS_SECRET_ACCESS_KEY = 'aZ9/sD+eF3gH2jK1lM0nO5pR8qT7uV6wI4xY1bC2' # C'est le FLAG
+AWS_STORAGE_BUCKET_NAME = 'django_to-do-list'
+AWS_S3_FILE_OVERWRITE = False
+AWS_DEFAULT_ACL = None
+DEFAULT_FILE_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
+STATICFILES_STORAGE = 'storages.backends.s3boto3.S3Boto3Storage'
